@@ -1,0 +1,182 @@
+[
+  {
+    "customer_id": 101,
+    "first_name": "Ravi",
+    "last_name": "Yadav",
+    "email": "user101@example.com",
+    "phone": "987654321",
+    "city": "Delhi",
+    "registration_date": "2023-09-14"
+  },
+  {
+    "customer_id": 102,
+    "first_name": "Nina",
+    "last_name": "Joshi",
+    "email": "user102@example.com",
+    "phone": "9876543210",
+    "city": "Mumbai",
+    "registration_date": "2024-01-21"
+  },
+  {
+    "customer_id": 103,
+    "first_name": "Sonal",
+    "last_name": "Sharma",
+    "email": "user103@example.com",
+    "phone": "9865432109",
+    "city": "Bangalore",
+    "registration_date": "2023-07-10"
+  },
+  {
+    "customer_id": 104,
+    "first_name": "Aarav",
+    "last_name": "Mehta",
+    "email": "user104@example.com",
+    "phone": "9876540104",
+    "city": "Pune",
+    "registration_date": "2024-02-12"
+  },
+  {
+    "customer_id": 105,
+    "first_name": "Priya",
+    "last_name": "Reddy",
+    "email": "user105@example.com",
+    "phone": "9876540105",
+    "city": "Hyderabad",
+    "registration_date": "2023-11-05"
+  },
+  {
+    "customer_id": 106,
+    "first_name": "Karan",
+    "last_name": "Patel",
+    "email": "user106@example.com",
+    "phone": "9876540106",
+    "city": "Ahmedabad",
+    "registration_date": "2024-03-18"
+  },
+  {
+    "customer_id": 107,
+    "first_name": "Meera",
+    "last_name": "Nair",
+    "email": "user107@example.com",
+    "phone": "9876540107",
+    "city": "Kochi",
+    "registration_date": "2023-08-22"
+  },
+  {
+    "customer_id": 108,
+    "first_name": "Vikram",
+    "last_name": "Singh",
+    "email": "user108@example.com",
+    "phone": "9876540108",
+    "city": "Jaipur",
+    "registration_date": "2024-04-09"
+  },
+  {
+    "customer_id": 109,
+    "first_name": "Ananya",
+    "last_name": "Iyer",
+    "email": "user109@example.com",
+    "phone": "9876540109",
+    "city": "Chennai",
+    "registration_date": "2023-12-15"
+  },
+  {
+    "customer_id": 110,
+    "first_name": "Rahul",
+    "last_name": "Verma",
+    "email": "user110@example.com",
+    "phone": "9876540110",
+    "city": "Lucknow",
+    "registration_date": "2024-05-27"
+  },
+  {
+    "customer_id": 111,
+    "first_name": "Divya",
+    "last_name": "Rao",
+    "email": "user111@example.com",
+    "phone": "9876540111",
+    "city": "Mysore",
+    "registration_date": "2023-10-03"
+  },
+  {
+    "customer_id": 112,
+    "first_name": "Arjun",
+    "last_name": "Kapoor",
+    "email": "user112@example.com",
+    "phone": "9876540112",
+    "city": "Chandigarh",
+    "registration_date": "2024-06-11"
+  },
+  {
+    "customer_id": 113,
+    "first_name": "Sneha",
+    "last_name": "Kulkarni",
+    "email": "user113@example.com",
+    "phone": "9876540113",
+    "city": "Nagpur",
+    "registration_date": "2023-06-19"
+  },
+  {
+    "customer_id": 114,
+    "first_name": "Aditya",
+    "last_name": "Shah",
+    "email": "user114@example.com",
+    "phone": "9876540114",
+    "city": "Surat",
+    "registration_date": "2024-07-02"
+  },
+  {
+    "customer_id": 115,
+    "first_name": "Kavya",
+    "last_name": "Menon",
+    "email": "user115@example.com",
+    "phone": "9876540115",
+    "city": "Thiruvananthapuram",
+    "registration_date": "2023-09-28"
+  },
+  {
+    "customer_id": 116,
+    "first_name": "Rohan",
+    "last_name": "Das",
+    "email": "user116@example.com",
+    "phone": "9876540116",
+    "city": "Kolkata",
+    "registration_date": "2024-08-14"
+  },
+  {
+    "customer_id": 117,
+    "first_name": "Pooja",
+    "last_name": "Mishra",
+    "email": "user117@example.com",
+    "phone": "9876540117",
+    "city": "Bhopal",
+    "registration_date": "2023-05-16"
+  },
+  {
+    "customer_id": 118,
+    "first_name": "Nikhil",
+    "last_name": "Gowda",
+    "email": "user118@example.com",
+    "phone": "9876540118",
+    "city": "Mangalore",
+    "registration_date": "2024-09-07"
+  },
+  {
+    "customer_id": 119,
+    "first_name": "Ishita",
+    "last_name": "Banerjee",
+    "email": "user119@example.com",
+    "phone": "9876540119",
+    "city": "Gurgaon",
+    "registration_date": "2023-04-25"
+  },
+  {
+    "customer_id": 120,
+    "first_name": "Sanjay",
+    "last_name": "Kumar",
+    "email": "user120@example.com",
+    "phone": "9876540120",
+    "city": "Coimbatore",
+    "registration_date": "2024-10-20"
+  }
+]
